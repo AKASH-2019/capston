@@ -86,10 +86,14 @@ project/
 │
 ├── utils/
 │   └── json_parser.py
-│
+|
+│── api/
+│   └── routes.py
+|
 ├── config/
 │   └── settings.py
 │
+|── app.py
 ├── main.py
 └── .env
 ```
